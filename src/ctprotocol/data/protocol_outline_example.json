@@ -1,0 +1,30 @@
+{
+  "title": "SYN-001: A Fictional Randomised, Double-Blind, Placebo-Controlled Phase II Study of Compound X in Adults With Condition Y",
+  "phase": "II",
+  "indication": "Condition Y (fictional)",
+  "design": "Randomised (1:1), double-blind, placebo-controlled, parallel-group, multicentre",
+  "population": "Adults aged 18-75 with ECOG 0-1 and adequate renal function who have received at least one prior therapy",
+  "intervention": "Compound X (fictional), oral, once daily",
+  "comparator": "Matching placebo",
+  "n_sites": 20,
+  "duration": "24 weeks of treatment plus 4 weeks of follow-up",
+  "rationale": "Compound X is a fictional agent used to demonstrate template-driven drafting. No efficacy or safety claims are made.",
+  "objectives": [
+    {"type": "primary", "objective": "Evaluate the efficacy of Compound X versus placebo", "endpoint": "Change from baseline in biomarker Z at Week 24"},
+    {"type": "secondary", "objective": "Evaluate response rate", "endpoint": "Proportion of participants with >= 30% reduction in biomarker Z at Week 24"},
+    {"type": "secondary", "objective": "Characterise safety and tolerability", "endpoint": "Incidence of treatment-emergent adverse events"},
+    {"type": "exploratory", "objective": "Explore molecular subgroups", "endpoint": "Change in biomarker Z by baseline molecular subtype"}
+  ],
+  "statistics": {
+    "endpoint_type": "continuous",
+    "delta": 5.0,
+    "sd": 12.0,
+    "alpha": 0.05,
+    "power": 0.8,
+    "dropout": 0.15,
+    "arms": 2,
+    "hypothesis": "H0: the mean change from baseline in biomarker Z at Week 24 is equal for Compound X and placebo; H1: the means differ.",
+    "primary_analysis": "Mixed model for repeated measures with treatment, visit, treatment-by-visit interaction and baseline value as covariates, using an unstructured covariance matrix.",
+    "multiplicity": "Secondary endpoints will be tested hierarchically only if the primary comparison is significant at the two-sided 5% level. Missing data will be handled under a missing-at-random assumption with tipping-point sensitivity analyses."
+  }
+}

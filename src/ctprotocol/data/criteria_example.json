@@ -1,0 +1,29 @@
+{
+  "protocol": "SYN-001 illustrative Phase II protocol (fictional)",
+  "note": "Fictional criteria authored for demonstration. Thresholds are illustrative, not clinical guidance.",
+  "inclusion": [
+    {"id": "I1", "field": "age", "operator": "between", "value": [18, 75], "description": "Age 18-75 years"},
+    {"id": "I2", "field": "ecog", "operator": "in", "value": [0, 1], "description": "ECOG performance status 0-1"},
+    {"id": "I3", "field": "egfr", "operator": ">=", "value": 60, "description": "eGFR >= 60 mL/min/1.73m2"},
+    {"id": "I4", "field": "bmi", "operator": "between", "value": [18.5, 40], "description": "BMI 18.5-40 kg/m2"},
+    {"id": "I5", "field": "prior_lines", "operator": ">=", "value": 1, "description": ">= 1 prior line of therapy"}
+  ],
+  "exclusion": [
+    {"id": "E1", "field": "cardiac_history", "operator": "is_true", "description": "Clinically significant cardiac history"},
+    {"id": "E2", "field": "pregnant", "operator": "is_true", "description": "Pregnancy"},
+    {"id": "E3", "field": "alt", "operator": ">", "value": 120, "description": "ALT > 3x ULN (ULN taken as 40 U/L)"},
+    {"id": "E4", "field": "hba1c", "operator": ">", "value": 9.0, "description": "Uncontrolled diabetes (HbA1c > 9%)"},
+    {"id": "E5", "field": "hepatitis_b", "operator": "is_true", "description": "Active hepatitis B"}
+  ],
+  "enrolment": {
+    "target_enrolment": 240,
+    "n_sites": 20,
+    "screened_per_site_per_month": 4.0,
+    "consent_rate": 0.8,
+    "site_activation_months": 6
+  },
+  "representativeness": {
+    "numeric": ["age", "egfr", "bmi"],
+    "categorical": ["sex", "race_ethnicity"]
+  }
+}

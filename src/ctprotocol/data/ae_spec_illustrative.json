@@ -1,0 +1,37 @@
+{
+  "domain": "AE_ILLUSTRATIVE",
+  "notice": "Illustrative specification authored for this repository. It is modelled on general SDTM/ADaM principles but is NOT CDISC Controlled Terminology, NOT a published CDISC conformance rule set and must not be used for regulatory submissions.",
+  "codelists": {
+    "SEVERITY_ILLUSTRATIVE": ["MILD", "MODERATE", "SEVERE"],
+    "YES_NO_ILLUSTRATIVE": ["Y", "N"],
+    "OUTCOME_ILLUSTRATIVE": ["RECOVERED", "RECOVERING", "NOT RECOVERED", "FATAL", "UNKNOWN"]
+  },
+  "variables": [
+    {"name": "STUDYID", "type": "text", "required": true, "label": "Study identifier"},
+    {"name": "USUBJID", "type": "text", "required": true, "label": "Unique subject identifier"},
+    {"name": "AESEQ", "type": "integer", "required": true, "min": 1, "label": "Sequence number"},
+    {"name": "AETERM", "type": "text", "required": true, "max_length": 200, "label": "Reported term"},
+    {"name": "AESEV", "type": "text", "required": true, "codelist": "SEVERITY_ILLUSTRATIVE", "label": "Severity"},
+    {"name": "AESER", "type": "text", "required": true, "codelist": "YES_NO_ILLUSTRATIVE", "label": "Serious event flag"},
+    {"name": "AEOUT", "type": "text", "required": true, "codelist": "OUTCOME_ILLUSTRATIVE", "label": "Outcome"},
+    {"name": "AESTDTC", "type": "date", "required": true, "label": "Start date (ISO 8601)"},
+    {"name": "AEENDTC", "type": "date", "required": false, "label": "End date (ISO 8601)"},
+    {"name": "AETOXGR", "type": "integer", "required": false, "min": 1, "max": 5, "label": "Toxicity grade"}
+  ],
+  "rules": [
+    {"id": "KEY-01", "type": "unique_key", "variables": ["USUBJID", "AESEQ"], "severity": "ERROR",
+     "description": "One record per subject and sequence number"},
+    {"id": "DATE-01", "type": "date_order", "start": "AESTDTC", "end": "AEENDTC", "severity": "ERROR",
+     "description": "End date must not precede start date"},
+    {"id": "COND-01", "type": "conditional_required", "if": {"variable": "AEOUT", "in": ["RECOVERED"]},
+     "then_required": "AEENDTC", "severity": "WARNING",
+     "description": "A resolved event should carry an end date"},
+    {"id": "COND-02", "type": "conditional_value", "if": {"variable": "AEOUT", "in": ["FATAL"]},
+     "then": {"variable": "AESER", "in": ["Y"]}, "severity": "ERROR",
+     "description": "A fatal outcome must be flagged serious"},
+    {"id": "CONS-01", "type": "constant_within_group", "group_by": "USUBJID", "variable": "STUDYID",
+     "severity": "ERROR", "description": "Study identifier constant within subject"},
+    {"id": "REF-01", "type": "reference", "variable": "USUBJID", "reference_variable": "USUBJID",
+     "severity": "ERROR", "description": "Every subject must exist in the subject reference table"}
+  ]
+}
