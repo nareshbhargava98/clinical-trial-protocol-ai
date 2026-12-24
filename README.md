@@ -1,4 +1,22 @@
-# clinical-trial-protocol-ai
+# Clinical research | How many met the criteria?
+
+Compare the recorded eligibility count with the full screening file.
+
+[![Screening records: 5,000 · Eligible records: 1,781](media/review.gif)](media/showcase.mp4)
+
+**1,781 ÷ 5,000 × 100 = 35.62%** · Screening records: 5,000 · Eligible records: 1,781
+
+The remaining records did not pass every check. A reviewer still needs to distinguish exclusions from missing information. Eligibility in a simulation is not a forecast of enrollment.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: clinical-trial-protocol-ai
+<!-- review-end -->
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -196,3 +214,9 @@ clinical-trial-protocol-ai/
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

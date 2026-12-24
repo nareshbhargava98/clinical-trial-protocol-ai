@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "Clinical documentation review agent",
+  "project": "clinical-trial-protocol-ai",
+  "mode": "deterministic_local",
+  "input": "examples/evidence_case.json",
+  "skill": "skills/evidence-handoff-review.md",
+  "requires_human_review": true
+}

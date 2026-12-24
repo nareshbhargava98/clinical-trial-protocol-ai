@@ -1,0 +1,18 @@
+Check this aggregate example. Return only JSON. Report count (value), denominator (total) and percent (100 * value / total, rounded to two decimals). Copy project and sources exactly. Set status to "Human review required". No other keys or claims.
+{
+  "project": "clinical-trial-protocol-ai",
+  "domain": "Clinical research",
+  "title": "How many met the criteria?",
+  "baseline": "Screening records",
+  "observed": "Eligible records",
+  "total": 5000,
+  "value": 1781,
+  "method": "Compare the recorded eligibility count with the full screening file.",
+  "interpretation": "The remaining records did not pass every check. A reviewer still needs to distinguish exclusions from missing information.",
+  "limitation": "Eligibility in a simulation is not a forecast of enrollment.",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "src/ctprotocol/data/synthetic_population.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

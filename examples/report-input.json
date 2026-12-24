@@ -1,0 +1,17 @@
+{
+  "project": "clinical-trial-protocol-ai",
+  "domain": "Clinical research",
+  "title": "How many met the criteria?",
+  "baseline": "Screening records",
+  "observed": "Eligible records",
+  "total": 5000,
+  "value": 1781,
+  "method": "Compare the recorded eligibility count with the full screening file.",
+  "interpretation": "The remaining records did not pass every check. A reviewer still needs to distinguish exclusions from missing information.",
+  "limitation": "Eligibility in a simulation is not a forecast of enrollment.",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "src/ctprotocol/data/synthetic_population.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

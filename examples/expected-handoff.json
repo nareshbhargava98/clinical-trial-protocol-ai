@@ -1,0 +1,12 @@
+{
+  "project": "clinical-trial-protocol-ai",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "amendment_version"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

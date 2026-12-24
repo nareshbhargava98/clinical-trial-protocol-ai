@@ -72,3 +72,15 @@ Every agent response that reports an analysis must contain, in order:
 4. **Interpretation** - 2-5 bullet points, each tied to a reported number.
 5. **Caveats** - assumptions, limitations, and the disclaimer: *research/educational use only; not validated for clinical or regulatory use; synthetic data only.*
 6. **Next steps** (optional) - concrete follow-up commands.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-amendment-version/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[How many met the criteria?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+Eligibility in a simulation is not a forecast of enrollment.

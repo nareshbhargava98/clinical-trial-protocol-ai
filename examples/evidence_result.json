@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "clinical-trial-protocol-ai",
+  "agent": "Clinical documentation review agent",
+  "question": "Check provenance and version information in an illustrative study packet.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "amendment_version"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

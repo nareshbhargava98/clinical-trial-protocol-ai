@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "clinical-trial-protocol-ai",
+  "question": "Check provenance and version information in an illustrative study packet.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "amendment_version"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "amendment_version": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "amendment_version": null
+      }
+    }
+  ]
+}

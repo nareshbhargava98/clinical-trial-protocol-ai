@@ -1,0 +1,11 @@
+{
+  "project": "clinical-trial-protocol-ai",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "src/ctprotocol/data/synthetic_population.csv"
+  ],
+  "status": "Human review required",
+  "count": 1781,
+  "denominator": 5000,
+  "percent": 35.62
+}
